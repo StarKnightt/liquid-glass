@@ -4,9 +4,20 @@ An Apple-style liquid glass lens for React. A glass droplet follows your cursor,
 
 **Every line of the effect is written from scratch in raw WebGL2.** No three.js, no shader libraries, no runtime dependencies. One file, copy it and own it.
 
+**[Live demo →](https://starknightt.github.io/liquid-glass/)**
+
 ## Preview
 
-Run the project locally and move your cursor around. Click for ripples.
+Try the [live demo](https://starknightt.github.io/liquid-glass/) — move your cursor around, click for ripples, then take your hands off and watch it drift on its own.
+
+Or run it locally:
+
+```bash
+git clone https://github.com/StarKnightt/liquid-glass.git
+cd liquid-glass
+npm install
+npm run dev
+```
 
 ## Tech Stack
 
