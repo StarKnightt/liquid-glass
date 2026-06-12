@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "liquid-glass",
+  "homepage": "https://github.com/StarKnightt/liquid-glass",
+  "items": [
+    {
+      "name": "liquid-glass",
+      "type": "registry:block",
+      "title": "Liquid Glass",
+      "description": "A cursor-following glass lens that refracts and magnifies your content, with click ripples and droplet physics. Written from scratch in raw WebGL2 — zero npm dependencies, no external libraries.",
+      "files": [
+        {
+          "path": "registry/new-york/liquid-glass/liquid-glass.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}

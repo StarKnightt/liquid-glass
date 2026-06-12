@@ -1,0 +1,55 @@
+{
+  "name": "liquid-glass",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Apple-style liquid glass lens component for React. A cursor-following glass blob that refracts and magnifies your content, written from scratch in raw WebGL2 with zero dependencies.",
+  "keywords": [
+    "react",
+    "liquid-glass",
+    "glass",
+    "animation",
+    "webgl",
+    "shader",
+    "refraction",
+    "shadcn",
+    "ui",
+    "component",
+    "nextjs",
+    "tailwindcss",
+    "interactive",
+    "lens"
+  ],
+  "author": "StarKnightt",
+  "license": "MIT",
+  "homepage": "https://github.com/StarKnightt/liquid-glass",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StarKnightt/liquid-glass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/StarKnightt/liquid-glass/issues"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "registry:build": "shadcn build"
+  },
+  "dependencies": {
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "shadcn": "^3.8.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
