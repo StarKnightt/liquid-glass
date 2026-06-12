@@ -29,6 +29,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local media (uploaded to GitHub as attachments, not committed)
+/media
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
