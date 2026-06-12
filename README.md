@@ -8,6 +8,9 @@ An Apple-style liquid glass lens for React. A glass droplet follows your cursor,
 
 ## Preview
 
+https://github.com/user-attachments/assets/88729608-3700-4672-addb-dc8a867207f5
+
+
 Try the [live demo](https://starknightt.github.io/liquid-glass/) — move your cursor around, click for ripples, then take your hands off and watch it drift on its own.
 
 Or run it locally:
